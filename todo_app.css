@@ -1,0 +1,45 @@
+body {
+  font-family: Arial;
+  text-align: center;
+  /* border: solid 2px;
+  width: 700px; */
+}
+
+#main-heading {
+  /* text-align: center; */
+}
+
+.todo-items {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* text-align: center; */
+  display: grid;
+  grid-template-columns: 200px 170px 100px;
+  gap: 1rem;
+  margin: 1rem;
+}
+
+#button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  display: grid;
+  grid-template-columns: 200px 170px 100px;
+  gap: 1rem;
+  margin: 1rem;
+}
+
+#btn {
+  background-color: rgb(10, 170, 10);
+  border-radius: 5px;
+  padding: 4px;
+  color: aliceblue;
+}
+
+#delete {
+  background-color: rgb(206, 10, 3);
+  border-radius: 5px;
+  padding: 4px;
+  color: aliceblue;
+}
